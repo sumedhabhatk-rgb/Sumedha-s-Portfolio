@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumedha Bhat K | Digital Media & Filmmaking Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: #00ffd5; text-decoration: none; }
+    section { padding: 80px 10%; }
+    h1, h2, h3 { font-weight: 700; }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .hero-text h1 { font-size: 3.2rem; }
+    .hero-text p { margin-top: 20px; max-width: 500px; }
+    .hero-img img {
+      width: 280px;
+      border-radius: 50%;
+      animation: float 4s ease-in-out infinite;
+      border: 4px solid #00ffd5;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    /* ABOUT */
+    .about p { max-width: 900px; }
+
+    /* EXPERIENCE */
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 16px;
+      margin-bottom: 25px;
+      transition: transform .3s;
+    }
+    .card:hover { transform: translateY(-8px); }
+
+    /* SKILLS */
+    .skills span {
+      display: inline-block;
+      background: #222;
+      padding: 10px 16px;
+      border-radius: 30px;
+      margin: 8px 8px 0 0;
+      font-size: 0.9rem;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .project img {
+      width: 100%;
+      border-radius: 16px;
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 40px 10%;
+      background: #080808;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Sumedha Bhat K</h1>
+      <h3>Digital Media & Filmmaking Student</h3>
+      <p>Creative multimedia artist skilled in video editing, animation, and content creation, passionate about visual storytelling and collaborative digital projects.</p>
+      <p>Mangalore, Karnataka | <a href="mailto:sumedhabhatk@gmail.com">sumedhabhatk@gmail.com</a> | +91 9663248993</p>
+    </div>
+    <div class="hero-img">
+      <!-- Replace profile.jpg with your photo -->
+      <img src="profile.jpg" alt="Sumedha Bhat" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>A dedicated and ambitious Digital Media and Filmmaking student with a strong foundation in storytelling and visual communication. Actively involved in academic and personal projects exploring creative content production, with hands-on experience in video editing, animation, and multimedia content creation.</p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Experience</h2>
+
+    <div class="card">
+      <h3>Science Utsav (Educational Services Pvt. Ltd) – Part-time Video Editor</h3>
+      <p>Jan 2024 – Jul 2024</p>
+      <p>Edited Instagram reels, YouTube shorts, and educational videos. Gained hands-on experience in Adobe Premiere Pro.</p>
+    </div>
+
+    <div class="card">
+      <h3>The Web People – Multimedia Editing Intern</h3>
+      <p>06-01-2025 to 22-01-2025</p>
+      <p>Edited multimedia content, supported brand storytelling, and assisted in visual communication ideation.</p>
+    </div>
+
+    <div class="card">
+      <h3>Shwetha Initiative, Mangaluru – Multimedia Editing Intern</h3>
+      <p>25-11-2025 to 16-12-2025</p>
+      <p>Created OTT-style reels inspired by Jio Hotstar formats, promo videos, and posters aligned with branding goals.</p>
+    </div>
+
+    <div class="card">
+      <h3>Alva’s College, Moodubidre – Internship Training</h3>
+      <p>24-11-2025 to 03-12-2025</p>
+      <p>Trained in traditional animation techniques and basic motion principles. Worked with After Effects.</p>
+    </div>
+
+    <div class="card">
+      <h3>Tindi.com – Video Editing & Content Creation Intern</h3>
+      <p>22-05-2025 to 08-06-2025</p>
+      <p>Assisted in content planning, fieldwork, shooting, and editing food-based short-form content.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <h3>Editing & Design Software</h3>
+    <div class="projects-grid">
+      <div class="project"><img src="premiere.png" alt="Adobe Premiere Pro"><p>Adobe Premiere Pro</p></div>
+      <div class="project"><img src="aftereffects.png" alt="After Effects"><p>After Effects</p></div>
+      <div class="project"><img src="photoshop.png" alt="Photoshop"><p>Adobe Photoshop</p></div>
+      <div class="project"><img src="illustrator.png" alt="Illustrator"><p>Adobe Illustrator</p></div>
+      <div class="project"><img src="canva.png" alt="Canva"><p>Canva</p></div>
+      <div class="project"><img src="figma.png" alt="Figma"><p>Figma</p></div>
+    </div>
+
+    <h3 style="margin-top:40px">Proficiency</h3>
+    <span>Premiere Pro – 70%</span>
+    <span>Photoshop – 75%</span>
+    <span>Illustrator – 70%</span>
+    <span>WordPress – Beginner</span>
+
+    <h3 style="margin-top:30px">Soft Skills</h3>
+    <span>Creativity</span>
+    <span>Adaptability</span>
+    <span>Listening</span>
+
+    <h3 style="margin-top:30px">Languages</h3>
+    <span>English (Professional)</span>
+    <span>Kannada (Native)</span>
+    <span>Hindi (Conversational)</span>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project">
+        <img src="thumb1.jpg" alt="The Web Short Film" />
+        <h3>The Web – Short Film (Editor)</h3>
+        <p><a href="https://youtu.be/f1gmUlCzHJ4" target="_blank">Watch</a></p>
+      </div>
+
+      <div class="project">
+        <img src="thumb2.jpg" alt="Vyooha Short Film" />
+        <h3>Vyooha – Award Winning Short Film (End Credits Animator)</h3>
+        <p><a href="https://youtu.be/z3h_mkOKILs" target="_blank">Watch</a></p>
+      </div>
+
+      <div class="project">
+        <img src="thumb3.jpg" alt="Stop Motion Film" />
+        <h3>Stop Motion Animated Film – 1st Prize</h3>
+        <p><a href="https://drive.google.com/file/d/1_bylwGenayC2Ocq--aQqe8z2U_2FDrlq/view" target="_blank">View</a></p>
+      </div>
+
+      <div class="project">
+        <img src="thumb4.jpg" alt="Feature Story" />
+        <h3>Feature Story – Sanidhya Special School</h3>
+        <p><a href="https://drive.google.com/file/d/1KIGs9HG5tVgsV7GELRDSYGFGlQH0cVKZ/view" target="_blank">Watch</a></p>
+      </div>
+
+      <div class="project">
+        <img src="thumb5.jpg" alt="Interview Agriculturist" />
+        <h3>Interview – Agriculturist</h3>
+        <p><a href="https://youtu.be/7-A58cd2UnE" target="_blank">Watch</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS & EXTRA -->
+  <section>
+    <h2>Publications, Content Creation & Achievements</h2>
+
+    <div class="card">
+      <h3>Co‑Author & Illustrator – “ವ್ಯಾಸಂಗಿಗಳ ಕಥೆಗಳು (Vyasangigala Kathegalu) – Part 2”</h3>
+      <p>ISBN: 978-93-342-0380-6</p>
+      <p>Published short story collection. 400+ copies sold.</p>
+      <img src="vyasangigala-kathegalu.jpg" alt="Vyasangigala Kathegalu Book" style="max-width:280px;border-radius:12px;margin-top:15px;">
+    </div>
+
+    <div class="card">
+      <h3>YouTube Content Creation</h3>
+      <p>Created animation tutorial video for my personal YouTube channel. Designed visuals and thumbnails using Photoshop.</p>
+      <p><a href="https://youtu.be/mxoDFP5tswQ" target="_blank">Watch YouTube Video</a></p>
+    </div>
+
+    <div class="card">
+      <h3>Short‑Form Video Creation (Instagram Reels)</h3>
+      <p>
+        <a href="https://www.instagram.com/reel/C4P9El-SA0i/" target="_blank">Reel 1</a> |
+        <a href="https://www.instagram.com/reel/C22BLaoSekX/" target="_blank">Reel 2</a> |
+        <a href="https://www.instagram.com/reel/C3CuyF7SlA2/" target="_blank">Reel 3</a> |
+        <a href="https://www.instagram.com/reel/C29usU5yTHv/" target="_blank">Reel 4</a>
+      </p>
+      <p>Created engaging reels for Science Utsav using trending audio, hooks, and transitions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Content Creation – Shwetha Initiative, Mangaluru</h3>
+      <p>Created OTT‑style reels, promo videos, posters, and social media content aligned with branding.</p>
+      <p><a href="https://drive.google.com/drive/folders/11Ugu3QWkFCNgAOW4gl2i3ubSLYA1Uf2e" target="_blank">View Shwetha Initiative Works</a></p>
+    </div>
+
+    <div class="card">
+      <h3>Content Creation – The Web People Internship</h3>
+      <p>
+        <a href="https://www.instagram.com/reel/DFxISyty5Yw/" target="_blank">Reel 1</a> |
+        <a href="https://www.instagram.com/reel/DFZjrLjSi9L/" target="_blank">Reel 2</a> |
+        <a href="https://www.instagram.com/reel/DFH7HkiSNyx/" target="_blank">Reel 3</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Personal Instagram – @_dha_vibes_</h3>
+      <p>Managed and grew a creative Instagram profile focused on animation, memes, and storytelling.</p>
+      <p><a href="https://www.instagram.com/_dha_vibes_/" target="_blank">Visit Instagram Profile</a></p>
+    </div>
+
+  </section>
+
+  <!-- UPCOMING -->
+  <section>
+    <h2>Upcoming Projects</h2>
+    <p>Editor for Final Semester Feature Film and a Mini Web Series.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Sumedha Bhat K | Digital Media & Filmmaking Portfolio</p>
+  </footer>
+
+</body>
+</html>
